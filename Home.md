@@ -18,17 +18,21 @@ A ver a ahora.
 
 
 ## Prueba 2
-  
-  
+ 
+Con esto pongo tiks.  
+ 
+- [X] \(Optional) Open a followup issue.    
 - [ ] \(Optional) Open a followup issue.  
   
   
 
 
-sigo escribiendo.  
+Ahora dos maneras de linkar a otra parte de la página.  
 
 
+https://github.com/ptibarra/hello-world/wiki/Home/_edit#prueba-1
 
+[Section 1](https://github.com/ptibarra/hello-world/wiki/Home/_edit#prueba-1)
 
 
 
